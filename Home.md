@@ -29,6 +29,9 @@ In addition to the previous project Ex2: https://github.com/Shir-Av/Ex2 classes 
 
 [Robot class](https://github.com/Shir-Av/Ex3/wiki/Robot-class)
 
+**package gameClient:**
+
+[GameClient class](https://github.com/Shir-Av/Ex3/wiki/GameClient)
 
 
 

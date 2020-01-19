@@ -27,6 +27,9 @@ In addition to the previous project Ex2: https://github.com/Shir-Av/Ex2 classes 
 
 [Fruit class](https://github.com/Shir-Av/Ex3/wiki/Fruit-class)
 
+[Robot class](https://github.com/Shir-Av/Ex3/wiki/Robot-class)
+
+
 
 
 

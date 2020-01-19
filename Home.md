@@ -33,6 +33,8 @@ In addition to the previous project Ex2: https://github.com/Shir-Av/Ex2 classes 
 
 [GameClient class](https://github.com/Shir-Av/Ex3/wiki/GameClient)
 
+[MyGameGUI class](https://github.com/Shir-Av/Ex3/wiki/MyGameGUI-class)
+
 
 
 
